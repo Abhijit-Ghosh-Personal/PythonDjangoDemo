@@ -1,0 +1,1 @@
+Do not put any secret things in static file
